@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+
+SPEC.md
+ReturnReady_Project_Spec.md
